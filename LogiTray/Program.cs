@@ -28,7 +28,3 @@ static class Program
         Application.Run(new TrayApp(args.Contains("--menu-preview")));
     }
 }
-
-
-
-

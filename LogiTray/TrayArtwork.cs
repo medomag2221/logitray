@@ -69,9 +69,3 @@ internal static class TrayArtwork
     [DllImport("user32.dll")] private static extern int GetSystemMetricsForDpi(int index, uint dpi);
     [DllImport("user32.dll")] private static extern bool DestroyIcon(IntPtr icon);
 }
-
-
-
-
-
-

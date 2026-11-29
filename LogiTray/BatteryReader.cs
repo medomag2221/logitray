@@ -80,6 +80,3 @@ internal static class BatteryReader
         return result;
     }
 }
-
-
-

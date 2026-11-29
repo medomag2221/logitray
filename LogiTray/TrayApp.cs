@@ -92,9 +92,3 @@ internal sealed class TrayApp : ApplicationContext
         menu.Close(); menu.Dispose(); menuOwner.Dispose(); timer.Stop(); timer.Dispose(); tray.Visible = false; tray.Icon?.Dispose(); tray.Dispose(); dispatcher.Dispose(); base.ExitThreadCore();
     }
 }
-
-
-
-
-
-
