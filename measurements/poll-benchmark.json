@@ -1,0 +1,94 @@
+{
+  "seconds": 60.0012054,
+  "cpuMilliseconds": 62.5,
+  "oneCorePercent": 0.10416457209072953,
+  "totalCpuPercent": 0.006510285755670596,
+  "logicalProcessors": 16,
+  "workingSetMiB": 41.86328125,
+  "samples": [
+    {
+      "index": 1,
+      "milliseconds": 2872.1047,
+      "requests": 17,
+      "sentBytes": 340,
+      "receivedBytes": 184,
+      "devices": [
+        {
+          "Name": "MX Keys S",
+          "Percent": 25,
+          "Status": "\u0417\u0430\u0440\u044F\u0436\u0430\u0435\u0442\u0441\u044F"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "milliseconds": 2978.4871,
+      "requests": 17,
+      "sentBytes": 340,
+      "receivedBytes": 184,
+      "devices": [
+        {
+          "Name": "MX Keys S",
+          "Percent": 25,
+          "Status": "\u0417\u0430\u0440\u044F\u0436\u0430\u0435\u0442\u0441\u044F"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "milliseconds": 2610.8339,
+      "requests": 17,
+      "sentBytes": 340,
+      "receivedBytes": 184,
+      "devices": [
+        {
+          "Name": "MX Keys S",
+          "Percent": 25,
+          "Status": "\u0417\u0430\u0440\u044F\u0436\u0430\u0435\u0442\u0441\u044F"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "milliseconds": 2923.0229,
+      "requests": 17,
+      "sentBytes": 340,
+      "receivedBytes": 184,
+      "devices": [
+        {
+          "Name": "MX Keys S",
+          "Percent": 25,
+          "Status": "\u0417\u0430\u0440\u044F\u0436\u0430\u0435\u0442\u0441\u044F"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "milliseconds": 2611.8318,
+      "requests": 17,
+      "sentBytes": 340,
+      "receivedBytes": 184,
+      "devices": [
+        {
+          "Name": "MX Keys S",
+          "Percent": 25,
+          "Status": "\u0417\u0430\u0440\u044F\u0436\u0430\u0435\u0442\u0441\u044F"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "milliseconds": 2775.9515,
+      "requests": 17,
+      "sentBytes": 340,
+      "receivedBytes": 184,
+      "devices": [
+        {
+          "Name": "MX Keys S",
+          "Percent": 25,
+          "Status": "\u0417\u0430\u0440\u044F\u0436\u0430\u0435\u0442\u0441\u044F"
+        }
+      ]
+    }
+  ]
+}
